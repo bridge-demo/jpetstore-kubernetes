@@ -391,3 +391,4 @@ jobs:
       #       kubectl apply -f ./alertmanager/Deployment.yaml -n monitoring --kubeconfig tmp_kube_config
       #       kubectl apply -f ./alertmanager/Service.yaml -n monitoring --kubeconfig tmp_kube_config
       #     fi
+# test 1798040395
